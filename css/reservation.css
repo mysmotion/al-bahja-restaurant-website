@@ -1,0 +1,34 @@
+/*Reservation part */
+
+.reserv{
+    text-align: center;
+}
+body {
+  background-color: #1c4444; 
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.reservation-form {
+  max-width: 400px;                
+  margin: 40px auto;               
+  padding: 20px;                   
+  background-color: #fdfaf6;      
+  border: 1px solid #ccc;          
+  border-radius: 8px;              
+}
+
+.reservation-form label {
+  display: block;                 
+  margin-top: 15px;                
+  font-weight: bold;               
+  color: #1f3d36;                  
+}
+
+.reservation-form input {
+  width: 100%;                     
+  padding: 10px;                   
+  margin-top: 5px;                
+  border-radius: 4px;             
+  box-sizing: border-box;          
+}
